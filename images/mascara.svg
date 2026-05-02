@@ -1,0 +1,41 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mascaraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d3436;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#636e72;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="#f8f8f8"/>
+  
+  <!-- Mascara tube -->
+  <rect x="125" y="90" width="50" height="140" rx="8" fill="url(#mascaraGrad)"/>
+  
+  <!-- Cap -->
+  <rect x="120" y="60" width="60" height="40" rx="10" fill="#2d3436"/>
+  
+  <!-- Wand -->
+  <rect x="148" y="40" width="4" height="30" fill="#636e72"/>
+  <ellipse cx="150" cy="35" rx="8" ry="4" fill="#2d3436"/>
+  
+  <!-- Brand area -->
+  <rect x="130" y="130" width="40" height="50" rx="3" fill="white" opacity="0.9"/>
+  <text x="150" y="145" text-anchor="middle" font-family="Arial" font-size="8" fill="#333">MASCARA</text>
+  <text x="150" y="158" text-anchor="middle" font-family="Arial" font-size="7" fill="#666">Volume</text>
+  <text x="150" y="170" text-anchor="middle" font-family="Arial" font-size="6" fill="#999">INTENSE</text>
+  
+  <!-- Eyelashes illustration -->
+  <g transform="translate(80,120)">
+    <path d="M0,0 Q5,-10 10,-5 Q15,-12 20,-7 Q25,-15 30,-10" stroke="#2d3436" stroke-width="2" fill="none"/>
+    <path d="M0,5 Q5,-5 10,0 Q15,-7 20,-2 Q25,-10 30,-5" stroke="#2d3436" stroke-width="2" fill="none"/>
+  </g>
+  
+  <g transform="translate(190,120)">
+    <path d="M0,0 Q5,-10 10,-5 Q15,-12 20,-7 Q25,-15 30,-10" stroke="#2d3436" stroke-width="2" fill="none"/>
+    <path d="M0,5 Q5,-5 10,0 Q15,-7 20,-2 Q25,-10 30,-5" stroke="#2d3436" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Shine effect -->
+  <rect x="140" y="95" width="3" height="120" fill="white" opacity="0.3"/>
+</svg>

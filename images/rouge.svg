@@ -1,0 +1,38 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tubeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d3436;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#636e72;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lipstickGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e84393;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d63031;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="#f8f8f8"/>
+  
+  <!-- Tube body -->
+  <rect x="120" y="100" width="60" height="150" rx="8" fill="url(#tubeGrad)"/>
+  
+  <!-- Tube cap -->
+  <rect x="115" y="60" width="70" height="50" rx="10" fill="#2d3436"/>
+  
+  <!-- Lipstick bullet -->
+  <rect x="135" y="80" width="30" height="40" rx="15" fill="url(#lipstickGrad)"/>
+  
+  <!-- Brand label -->
+  <rect x="125" y="140" width="50" height="30" rx="3" fill="white" opacity="0.9"/>
+  <text x="150" y="155" text-anchor="middle" font-family="Arial" font-size="8" fill="#333">ROUGE</text>
+  <text x="150" y="165" text-anchor="middle" font-family="Arial" font-size="6" fill="#666">MAT</text>
+  
+  <!-- Decorative swatches -->
+  <circle cx="80" cy="120" r="8" fill="#e84393"/>
+  <circle cx="220" cy="140" r="8" fill="#d63031"/>
+  <circle cx="70" cy="200" r="6" fill="#fd79a8"/>
+  <circle cx="230" cy="180" r="6" fill="#e84393"/>
+  
+  <!-- Shine effect -->
+  <rect x="140" y="105" width="4" height="120" fill="white" opacity="0.3"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paletteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d3436;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#636e72;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="#f8f8f8"/>
+  
+  <!-- Palette case -->
+  <rect x="60" y="100" width="180" height="100" rx="10" fill="url(#paletteGrad)" stroke="#ddd" stroke-width="2"/>
+  
+  <!-- Mirror -->
+  <rect x="70" y="110" width="80" height="80" rx="5" fill="#f8f9fa" stroke="#ddd" stroke-width="1"/>
+  <rect x="75" y="115" width="70" height="70" rx="3" fill="#e9ecef"/>
+  
+  <!-- Eyeshadow pans (3x4 grid) -->
+  <!-- Row 1 -->
+  <circle cx="170" cy="125" r="12" fill="#8e44ad"/>
+  <circle cx="195" cy="125" r="12" fill="#e74c3c"/>
+  <circle cx="220" cy="125" r="12" fill="#f39c12"/>
+  
+  <!-- Row 2 -->
+  <circle cx="170" cy="150" r="12" fill="#27ae60"/>
+  <circle cx="195" cy="150" r="12" fill="#3498db"/>
+  <circle cx="220" cy="150" r="12" fill="#9b59b6"/>
+  
+  <!-- Row 3 -->
+  <circle cx="170" cy="175" r="12" fill="#34495e"/>
+  <circle cx="195" cy="175" r="12" fill="#95a5a6"/>
+  <circle cx="220" cy="175" r="12" fill="#ecf0f1"/>
+  
+  <!-- Applicator brushes -->
+  <rect x="160" y="85" width="3" height="20" fill="#8b4513"/>
+  <ellipse cx="161.5" cy="82" rx="4" ry="3" fill="#ddd"/>
+  
+  <rect x="190" y="85" width="3" height="20" fill="#8b4513"/>
+  <ellipse cx="191.5" cy="82" rx="4" ry="3" fill="#ddd"/>
+  
+  <!-- Brand label -->
+  <rect x="80" y="160" width="60" height="20" rx="3" fill="white" opacity="0.9"/>
+  <text x="110" y="173" text-anchor="middle" font-family="Arial" font-size="8" fill="#333">PALETTE OMBRES</text>
+  
+  <!-- Sparkle effects -->
+  <circle cx="50" cy="80" r="2" fill="#ffd700" opacity="0.7"/>
+  <circle cx="250" cy="90" r="3" fill="#ffd700" opacity="0.7"/>
+  <circle cx="40" cy="220" r="2" fill="#ffd700" opacity="0.7"/>
+  <circle cx="260" cy="210" r="2" fill="#ffd700" opacity="0.7"/>
+</svg>
